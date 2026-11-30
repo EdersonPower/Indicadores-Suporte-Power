@@ -146,7 +146,7 @@
       "name": "Thamires",
       "displayName": "Thamires",
       "role": "Analista de Suporte",
-      "status": "active",
+      "status": "inactive",
       "photo": "assets/img/team/Thamires.jpg",
       "goals": {
         "att": 500,
@@ -157,7 +157,7 @@
       },
       "admissionDate": "2026-08-31",
       "birthDayMonth": "16/05",
-      "terminationDate": null,
+      "terminationDate": "2026-11-28",
       "achievements": []
     },
     {

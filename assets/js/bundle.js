@@ -198,7 +198,9 @@ function loadSavedTeam(){
           ramal:base.ramal||previous.ramal,
           admissionDate:previous.admissionDate||base.admissionDate||'',
           birthDayMonth:previous.birthDayMonth||base.birthDayMonth||'',
-          terminationDate:previous.terminationDate||base.terminationDate||null,
+          // Desligamento registrado no team.json sempre prevalece sobre o que foi salvo neste navegador.
+          status:base.status==='inactive'?'inactive':(previous.status||base.status),
+          terminationDate:base.terminationDate||previous.terminationDate||null,
           achievements:[...(base.achievements||[]),...(previous.achievements||[])].filter((item,index,arr)=>arr.findIndex(x=>JSON.stringify(x)===JSON.stringify(item))===index),
           goals:{...(base.goals||{}),...(previous.goals||{})}
         };
